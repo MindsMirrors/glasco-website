@@ -1,7 +1,7 @@
 import logo from './logo.svg';
 import Home from "./pages/Home";
 import './App.css';
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Nav from "./components/Nav";
 import Footer from './components/Footer';
 import About from './pages/About';
@@ -11,10 +11,10 @@ function App() {
     <Router>
       <div className="App">
         <Nav />
-          <Routes>
-            <Route path="/" exact element={Home} />
-            <Route path="/about" element={About} />
-          </Routes>
+        <Routes>
+          <Route path="/" exact element={<Home />} />
+          <Route path="/about" exact element={<About />} />
+        </Routes>
         <Footer />
       </div>
     </Router>

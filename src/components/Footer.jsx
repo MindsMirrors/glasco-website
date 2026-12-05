@@ -13,7 +13,7 @@ function Footer() {
           </Link>
           <div className="footer__list">
             <Link to="/" className="footer__link">Home</Link>
-            <span className="footer__link no-cursor">About</span>
+            <Link to="/about" className="footer__link">About</Link>
             <Link className="footer__link">Services</Link>
             <Link className="footer__link">Contact</Link>
           </div>
